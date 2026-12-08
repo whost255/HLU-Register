@@ -1,9 +1,10 @@
 name: Build HLU Register APK
 
-on:
+'on':
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -22,7 +23,7 @@ jobs:
           java-version: '17'
 
       - name: Set up Android SDK
-       uses: android-actions/setup-android@v4
+        uses: android-actions/setup-android@v4
 
       - name: Install Android SDK
         run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
