@@ -9,7 +9,8 @@ def registerUrl = configuredRegisterUrl.trim() ? configuredRegisterUrl.trim() : 
 
 android {
     namespace 'com.triovision.hlu'
-    compileSdk 37
+    compileSdk 36
+    buildToolsVersion '36.0.0'
 
     defaultConfig {
         applicationId 'com.triovision.hlu'
